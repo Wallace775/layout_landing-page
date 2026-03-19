@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>The Metropolitan Museum of Art</title>
+    <link
+      rel="icon"
+      href="https://Wallace775.github.io/layout_landing-page/assets/logo-1KLa47-B.png"
+    />
+    <!-- Google Fonts - Cinzel e Roboto -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="https://Wallace775.github.io/layout_landing-page/assets/index-CmGEd0eA.js"></script>
+    <link rel="stylesheet" crossorigin href="https://Wallace775.github.io/layout_landing-page/assets/index-BGmeW80Z.css">
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="header__container container">
+        <!-- Logo: TEXTO "THE MET" (não imagem) -->
+        <a
+          href="#"
+          class="header__logo logo"
+        >
+          <span class="logo__line">THE</span>
+          <span class="logo__line">MET</span>
+        </a>
+
+        <div class="header__actions">
+          <!-- Phone with Hover Effect -->
+          <a
+            href="tel:+12125357710"
+            class="header__phone phone"
+            aria-label="Call us"
+          >
+            <!-- SVG INLINE DO TELEFONE -->
+            <svg class="header__phone-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+            </svg>
+            
+            <span class="phone__number">+1 212-535-7710</span>
+          </a>
+
+          <!-- Menu Toggle -->
+          <a
+            href="#menu"
+            class="header__menu-button menu-button"
+            aria-label="Open menu"
+          >
+            <span class="menu-button__line"></span>
+            <span class="menu-button__line"></span>
+            <span class="menu-button__line"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <h1 class="hero__title">
+          WELCOME<br>TO THE MET
+        </h1>
+      </div>
+    </section>
+
+    <nav
+      id="menu"
+      class="menu"
+    >
+      <div class="menu__container">
+        <!-- Header: Logo + Botão Fechar -->
+        <div class="menu__header">
+          <a href="#" class="menu__logo logo">
+            <span class="logo__line">THE</span>
+            <span class="logo__line">MET</span>
+          </a>
+          <button class="menu__close" aria-label="Close menu">×</button>
+        </div>
+        
+        <!-- Links de Navegação -->
+        <nav class="menu__nav">
+          <a href="#" class="menu__link">HOME</a>
+          <a href="#hours" class="menu__link">ABOUT US</a>
+          <a href="#gallery" class="menu__link">GALLERY</a>
+          <a href="#exhibitions" class="menu__link">EXPLORE ONLINE</a>
+          <a href="#contact" class="menu__link">CONTACTS</a>
+        </nav>
+        
+        <!-- Informações de Contato -->
+        <div class="menu__contact">
+          <div class="contact-info">
+            <p class="contact-info__label">THE MET FIFTH AVENUE</p>
+            <a href="tel:+12125357710" class="contact-info__phone">+1 212-535-7710</a>
+          </div>
+          <div class="contact-info">
+            <p class="contact-info__label">THE MET CLOISTERS</p>
+            <a href="tel:+12129233700" class="contact-info__phone">+1 212-923-3700</a>
+          </div>
+        </div>
+        
+        <!-- Botão Call to Order -->
+        <a href="tel:+12125357710" class="menu__button">CALL TO ORDER</a>
+      </div>
+    </nav>
+
+    <main class="content">
+      <!-- MUSEUM HOURS SECTION -->
+      <section id="hours" class="museum-hours">
+        <div class="museum-hours__container container">
+          <div class="museum-hours__grid">
+            <!-- Lado Esquerdo: Título -->
+            <div class="museum-hours__header">
+              <span class="museum-hours__label">Plan your visit</span>
+              <h2 class="museum-hours__title">MUSEUM HOURS</h2>
+            </div>
+            
+            <!-- Lado Direito: Informações -->
+            <div class="museum-hours__info">
+              <!-- Fifth Avenue -->
+              <div class="hours-box">
+                <h3 class="hours-box__title">THE MET FIFTH AVENUE</h3>
+                <div class="hours-box__schedule">
+                  <div class="schedule-row">
+                    <span class="schedule-row__time">10 AM - 5 PM</span>
+                    <span class="schedule-row__days">SUN, MON, TUE, THU</span>
+                  </div>
+                  <div class="schedule-row">
+                    <span class="schedule-row__time">10 AM - 9 PM</span>
+                    <span class="schedule-row__days">FRI, SAT</span>
+                  </div>
+                  <div class="schedule-row">
+                    <span class="schedule-row__time">Closed</span>
+                    <span class="schedule-row__days">WED</span>
+                  </div>
+                </div>
+                <div class="hours-box__closed">
+                  <span class="hours-box__closed-label">CLOSED ON</span>
+                  <p class="hours-box__closed-text">THANKSGIVING DAY, DEC 25, JAN 1, AND THE FIRST MONDAY IN MAY.</p>
+                </div>
+              </div>
+              
+              <!-- Cloisters -->
+              <div class="hours-box">
+                <h3 class="hours-box__title">THE MET CLOISTERS</h3>
+                <div class="hours-box__schedule">
+                  <div class="schedule-row">
+                    <span class="schedule-row__time">10 AM - 4:30 PM</span>
+                    <span class="schedule-row__days">THU - TUE</span>
+                  </div>
+                  <div class="schedule-row">
+                    <span class="schedule-row__time">Closed</span>
+                    <span class="schedule-row__days">WED</span>
+                  </div>
+                </div>
+                <div class="hours-box__closed">
+                  <span class="hours-box__closed-label">CLOSED ON</span>
+                  <p class="hours-box__closed-text">THANKSGIVING DAY, DEC 25, JAN 1</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NOW ON VIEW SECTION -->
+      <section id="exhibitions" class="exhibitions">
+        <div class="exhibitions__container container">
+          <h2 class="exhibitions__title">NOW ON VIEW</h2>
+          <p class="exhibitions__subtitle">EXPLORE EXHIBITION GALLERY GUIDES, VIDEOS, ARTICLES, AND MORE.</p>
+          
+          <!-- LINHA 1: about.jpg (2fr) + gallery-1.jpg (1fr) -->
+          <div class="exhibitions__row exhibitions__row--2cols">
+            <div class="exhibitions__card exhibitions__card--wider">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/about-BvM6HQ-M.jpg"
+                alt="A New Look at Old Masters"
+                class="exhibitions__image"
+              />
+            </div>
+            <div class="exhibitions__card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/gallery-1-C63VI6op.jpg"
+                alt="Portrait with ruff collar"
+                class="exhibitions__image"
+              />
+            </div>
+          </div>
+          <div class="exhibitions__text-block">
+            <h3 class="exhibitions__text-title">A NEW LOOK AT OLD MASTERS</h3>
+            <p class="exhibitions__text-date">December 12, 2020 – Through Spring 2023</p>
+          </div>
+
+          <!-- LINHA 2: 3 imagens iguais (1fr cada) -->
+          <div class="exhibitions__row exhibitions__row--3cols">
+            <div class="exhibitions__card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/gallery-2-Brfbstn4.jpg"
+                alt="Bodhisattva"
+                class="exhibitions__image"
+              />
+            </div>
+            <div class="exhibitions__card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/gallery-3-BLSQA9qA.jpg"
+                alt="Mandala"
+                class="exhibitions__image"
+              />
+            </div>
+            <div class="exhibitions__card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/gallery-4-ByWCN56d.jpg"
+                alt="Tapestry"
+                class="exhibitions__image"
+              />
+            </div>
+          </div>
+          <div class="exhibitions__text-block">
+            <h3 class="exhibitions__text-title">BODHISATTVAS OF WISDOM, COMPASSION, AND POWER</h3>
+            <p class="exhibitions__text-date">March 27, 2021 – October 30, 2022</p>
+          </div>
+
+          <!-- LINHA 3: gallery-5.jpg (1fr) + gallery-6.jpg (2fr) -->
+          <div class="exhibitions__row exhibitions__row--2cols-reverse">
+            <div class="exhibitions__card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/gallery-5-Ci1g17sS.jpg"
+                alt="Clocks"
+                class="exhibitions__image"
+              />
+            </div>
+            <div class="exhibitions__card exhibitions__card--wider">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/gallery-6-CrYsdFvL.jpg"
+                alt="Dancing statues"
+                class="exhibitions__image"
+              />
+            </div>
+          </div>
+          <div class="exhibitions__text-block">
+            <h3 class="exhibitions__text-title">INSPIRING WALT DISNEY: THE ANIMATION OF FRENCH DECORATIVE ARTS</h3>
+            <p class="exhibitions__text-date">December 10, 2021 – March 6, 2022</p>
+          </div>
+          
+          <div class="exhibitions__button-wrapper">
+            <a href="#" class="exhibitions__button">VIEW ALL EXHIBITIONS</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- MORE TO EXPLORE ONLINE SECTION -->
+      <section class="explore-online">
+        <div class="explore-online__container container">
+          <!-- Título em DUAS LINHAS -->
+          <h2 class="explore-online__title">
+            <span class="explore-online__title-line">MORE TO EXPLORE</span>
+            <span class="explore-online__title-line explore-online__title-line--online">ONLINE</span>
+          </h2>
+          
+          <div class="explore-online__cards">
+            <!-- Card 1: Collection Areas -->
+            <a href="#" class="explore-card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/collection-areas-DyUrT9zP.jpg"
+                alt="Collection Areas"
+                class="explore-card__image"
+              />
+              <h3 class="explore-card__title">COLLECTION AREAS</h3>
+              <p class="explore-card__text">
+                These collection areas study, exhibit, and care for the objects in The Met collection.
+              </p>
+            </a>
+            
+            <!-- Card 2: Travel -->
+            <a href="#" class="explore-card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/travel-DsBHfyR7.jpg"
+                alt="Travel"
+                class="explore-card__image"
+              />
+              <h3 class="explore-card__title">TRAVEL</h3>
+              <p class="explore-card__text">
+                Travel with The Met connects the Museum's wide and diverse audience to art, inspiration, and historical perspective.
+              </p>
+            </a>
+            
+            <!-- Card 3: Virtual Group Tours -->
+            <a href="#" class="explore-card">
+              <img
+                src="https://Wallace775.github.io/layout_landing-page/assets/virtual-tours-CTkTJ0VE.jpg"
+                alt="Virtual Group Tours"
+                class="explore-card__image"
+              />
+              <h3 class="explore-card__title">VIRTUAL GROUP TOURS</h3>
+              <p class="explore-card__text">
+                Request a guided tour, reserve admission and lead your own small group, or request a live virtual tour led by a Museum guide.
+              </p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="contact">
+        <div class="contact__container container">
+          <h2 class="contact__title">CONTACT US</h2>
+          
+          <div class="contact__wrapper">
+            <!-- Coluna 1: Fifth Avenue -->
+            <div class="contact__location">
+              <h3 class="contact__location-title">THE MET FIFTH AVENUE</h3>
+              
+              <div class="contact__item">
+                <span class="contact__label">PHONE</span>
+                <a href="tel:+12125357710" class="contact__phone">+1 212-535-7710</a>
+              </div>
+              
+              <div class="contact__item">
+                <span class="contact__label">ADDRESS</span>
+                <p class="contact__address">
+                  1000 FIFTH AVENUE<br>
+                  NEW YORK, NY 10028
+                </p>
+              </div>
+            </div>
+            
+            <!-- Coluna 2: Cloisters -->
+            <div class="contact__location">
+              <h3 class="contact__location-title">THE MET CLOISTERS</h3>
+              
+              <div class="contact__item">
+                <span class="contact__label">PHONE</span>
+                <a href="tel:+12129233700" class="contact__phone">+1 212-923-3700</a>
+              </div>
+              
+              <div class="contact__item">
+                <span class="contact__label">ADDRESS</span>
+                <p class="contact__address">
+                  99 MARGARET CORBIN DRIVE<br>
+                  FORT TRYON PARK<br>
+                  NEW YORK, NY 10040
+                </p>
+              </div>
+            </div>
+            
+            <!-- Coluna 3: Formulário -->
+            <form class="contact__form" action="#" method="POST">
+              <div class="form-group">
+                <input type="text" id="name" name="name" class="form-input" placeholder="NAME" required />
+              </div>
+              
+              <div class="form-group">
+                <input type="email" id="email" name="email" class="form-input" placeholder="EMAIL" required />
+              </div>
+              
+              <div class="form-group">
+                <textarea id="message" name="message" class="form-textarea" placeholder="MESSAGE" rows="5" required></textarea>
+              </div>
+              
+              <button type="submit" class="form-button">SEND</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__background-wrapper">
+        <img
+          src="https://Wallace775.github.io/layout_landing-page/assets/footer-display-D2jIVxq6.jpg"
+          alt="Museum Display"
+          class="footer__background"
+        />
+      </div>
+      <div class="footer__overlay"></div>
+      <div class="footer__container container">
+        <p class="footer__text">© 2024 The MET. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
